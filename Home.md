@@ -1,4 +1,3 @@
-# Bienvenidos
 
 Hola a todos! Quiero compartir con ustedes una forma verdaderamente innovadora en la que abordo el desarrollo de software: la metodología FLAC-DS. En un mundo donde la eficiencia y la calidad son cruciales, he encontrado una forma de combinar lo mejor de ambos mundos.
 
